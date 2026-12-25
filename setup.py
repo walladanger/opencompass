@@ -133,7 +133,7 @@ def do_setup():
         long_description_content_type='text/markdown',
         maintainer='OpenCompass Authors',
         cmdclass={'download_nltk': DownloadNLTK},
-        setup_requires=['nltk==3.8'],
+        setup_requires=['nltk==3.10.4'],
         python_requires='>=3.9.0',
         install_requires=parse_requirements('requirements/runtime.txt'),
         extras_require={
