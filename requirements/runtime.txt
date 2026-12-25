@@ -16,7 +16,7 @@ jieba
 json5
 jsonlines
 mmengine-lite==0.11.0rc3
-nltk>=3.7
+nltk>=3.10.4
 numpy>=1.23.4,<2.0.0
 openai
 opencv-python-headless
