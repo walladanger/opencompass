@@ -1,4 +1,4 @@
-docutils==0.18.1
+docutils==0.23.1
 modelindex
 myst-parser
 -e git+https://github.com/open-compass/pytorch_sphinx_theme.git#egg=pytorch_sphinx_theme
